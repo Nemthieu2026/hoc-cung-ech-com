@@ -2,6 +2,7 @@
 import fs from 'fs';
 import path from 'path';
 import { execSync } from 'child_process';
+import crypto from 'crypto';
 const W = '/home/user/hoc/web', OUT = '/home/user/hoc/webout', M4A = '/home/user/hoc/m4a';
 const VERSION = /const VERSION = '([^']+)'/.exec(fs.readFileSync(W + '/src/main.js', 'utf8'))[1];
 execSync(`node ${W}/build/build.mjs`, { stdio: 'inherit' });
@@ -17,6 +18,8 @@ fs.writeFileSync(OUT + '/manifest.webmanifest', JSON.stringify({
   background_color: '#e8f8e0', theme_color: '#2fbf5a', lang: 'vi',
   icons: [{ src: 'img/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: 'img/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }],
 }, null, 1));
+const HASH = crypto.createHash('sha1').update(fs.readFileSync(OUT + '/js/app.js')).update(fs.readFileSync(OUT + '/css/app.css')).digest('hex').slice(0, 8);
+const V = VERSION + '-' + HASH;
 let html = fs.readFileSync(W + '/www/index.html', 'utf8');
 html = html.replace('<link rel="icon" href="img/icon-192.png">', `<link rel="icon" href="img/icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -26,17 +29,19 @@ html = html.replace('<link rel="icon" href="img/icon-192.png">', `<link rel="ico
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Ếch cốm">
 <script>window.__AUDIO_EXT = 'm4a';</script>`);
-html = html.replace('<script src="js/app.js"></script>', `<script src="js/app.js?v=${VERSION}"></script>
+html = html.replace('<link rel="stylesheet" href="css/app.css">', `<link rel="stylesheet" href="css/app.css?v=${V}">`);
+html = html.replace('<script src="js/app.js"></script>', `<script src="js/app.js?v=${V}"></script>
 <script>if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js'); });</script>`);
 fs.writeFileSync(OUT + '/index.html', html);
 // service worker: lưu sẵn phần chính; giọng đọc lưu dần khi nghe (chạy được khi không có mạng)
-const core = ['./', 'index.html', `js/app.js?v=${VERSION}`, 'css/app.css', 'fonts/baloo-latin.woff2', 'fonts/baloo-vi.woff2', 'img/icon-192.png', 'img/icon-180.png', 'img/icon-512.png', 'manifest.webmanifest'];
-fs.writeFileSync(OUT + '/sw.js', `const CACHE = 'hoc-cung-ech-com-${VERSION}';
+const core = ['./', 'index.html', `js/app.js?v=${V}`, `css/app.css?v=${V}`, 'fonts/baloo-latin.woff2', 'fonts/baloo-vi.woff2', 'img/icon-192.png', 'img/icon-180.png', 'img/icon-512.png', 'manifest.webmanifest'];
+fs.writeFileSync(OUT + '/sw.js', `const CACHE = 'hoc-cung-ech-com-${V}';
 const CORE = ${JSON.stringify(core)};
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
+  if (e.request.mode === 'navigate') { e.respondWith(fetch(e.request).then((r) => { const cp = r.clone(); caches.open(CACHE).then((c) => c.put('index.html', cp)); return r; }).catch(() => caches.match('index.html'))); return; }
   e.respondWith(caches.match(e.request).then((hit) => hit || fetch(e.request).then((r) => {
     if (r && r.ok && new URL(e.request.url).origin === location.origin) { const cp = r.clone(); caches.open(CACHE).then((c) => c.put(e.request, cp)); }
     return r;
