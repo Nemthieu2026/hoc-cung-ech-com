@@ -235,3 +235,18 @@ button { font-family: inherit; color: inherit; border: none; cursor: pointer; }
 .autobar { display: flex; justify-content: center; margin: 2px 0 6px; }
 .autobar .pill { font-size: 15px; padding: 5px 14px; opacity: .7; }
 .autobar .pill.on { opacity: 1; background: #e8f5e9; }
+/* ếch 2D dự phòng */
+.frog2d { touch-action: manipulation; display: flex !important; align-items: center; justify-content: center; }
+.frog2d svg { display: block; overflow: visible; }
+.frog2d .f2 { transform-origin: 100px 190px; transform-box: view-box; }
+.frog2d.a2-hop .f2 { animation: a2hop .7s ease-in-out; }
+.frog2d.a2-happy .f2 { animation: a2happy 1.5s ease-in-out; }
+.frog2d.a2-sad .f2 { animation: a2sad 1.2s ease-in-out; }
+.frog2d.a2-wave .f2 { animation: a2wave .6s ease-in-out 3; }
+.frog2d.a2-talk .f2 { animation: a2talk .35s ease-in-out infinite; }
+@keyframes a2hop { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-22px) scale(1.03,.97) } }
+@keyframes a2happy { 0%,100% { transform: translateY(0) rotate(0) } 25% { transform: translateY(-34px) rotate(-8deg) } 50% { transform: translateY(0) rotate(0) } 75% { transform: translateY(-24px) rotate(8deg) } }
+@keyframes a2sad { 0%,100% { transform: rotate(0) } 30% { transform: rotate(-5deg) scaleY(.95) } 70% { transform: rotate(5deg) scaleY(.95) } }
+@keyframes a2wave { 0%,100% { transform: rotate(0) } 50% { transform: rotate(6deg) } }
+@keyframes a2talk { 0%,100% { transform: scale(1) } 50% { transform: scale(1.03,.97) } }
+@media (prefers-reduced-motion: reduce) { .frog2d .f2 { animation: none !important } }

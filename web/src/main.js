@@ -3,6 +3,7 @@ import { TOPICS, SONGS, STORIES, COLORS, SHAPES, PRAISE_EN, PRAISE_VI, RETRY_EN,
 import CREDITS from './real-credits.json';
 import { pic, noto, kidSvg, BODY_SPOTS, sceneSvg, storyCover, shapeSvg, logoSvg, letterTile, songScene, songKid } from './art.js';
 import { Frog3D } from './frog3d.js';
+import { Frog2D } from './frog2d.js';
 import * as A from './audio.js';
 import * as DB from './store.js';
 
@@ -45,7 +46,8 @@ function allTopics() {
 }
 
 // ===== Ếch & lời nói =====
-const frog = new Frog3D();
+let frog;
+try { frog = new Frog3D(); } catch (e) { frog = new Frog2D(); }
 frog.onTap = () => { A.sfx('boing'); talk(pick([LINES.tap, LINES.hop, LINES.hi])); };
 let bubbleEl = null;
 function bubble(en, vi) {
