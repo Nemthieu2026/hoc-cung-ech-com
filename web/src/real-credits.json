@@ -1,0 +1,746 @@
+[
+ {
+  "word": "ant",
+  "title": "En-us-ant.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-ant.ogg",
+  "dur": 0.51
+ },
+ {
+  "word": "bear",
+  "title": "En-us-bear.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-bear.ogg",
+  "dur": 0.39
+ },
+ {
+  "word": "cat",
+  "title": "En-us-cat.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-cat.ogg",
+  "dur": 0.47
+ },
+ {
+  "word": "dog",
+  "title": "En-us-dog.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-dog.ogg",
+  "dur": 0.55
+ },
+ {
+  "word": "elephant",
+  "title": "En-us-elephant.ogg",
+  "artist": "",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-elephant.ogg",
+  "dur": 0.96
+ },
+ {
+  "word": "frog",
+  "title": "En-us-frog.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-frog.ogg",
+  "dur": 0.55
+ },
+ {
+  "word": "giraffe",
+  "title": "En-us-giraffe.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-giraffe.ogg",
+  "dur": 0.96
+ },
+ {
+  "word": "horse",
+  "title": "En-us-horse.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-horse.ogg",
+  "dur": 0.6
+ },
+ {
+  "word": "ice cream",
+  "title": "En-us-ice cream.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-ice_cream.ogg",
+  "dur": 0.65
+ },
+ {
+  "word": "jellyfish",
+  "title": "En-us-jellyfish.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-jellyfish.ogg",
+  "dur": 1.05
+ },
+ {
+  "word": "kangaroo",
+  "title": "En-us-kangaroo.ogg",
+  "artist": "Dean14",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-kangaroo.ogg",
+  "dur": 0.96
+ },
+ {
+  "word": "lion",
+  "title": "En-us-lion.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-lion.ogg",
+  "dur": 0.6
+ },
+ {
+  "word": "monkey",
+  "title": "En-us-monkey.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-monkey.ogg",
+  "dur": 0.54
+ },
+ {
+  "word": "nest",
+  "title": "En-us-nest.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-nest.ogg",
+  "dur": 1.1
+ },
+ {
+  "word": "octopus",
+  "title": "En-us-octopus.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-octopus.ogg",
+  "dur": 1.07
+ },
+ {
+  "word": "penguin",
+  "title": "En-us-penguin.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-penguin.ogg",
+  "dur": 0.56
+ },
+ {
+  "word": "queen",
+  "title": "En-us-queen.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-queen.ogg",
+  "dur": 0.54
+ },
+ {
+  "word": "rabbit",
+  "title": "En-us-rabbit.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-rabbit.ogg",
+  "dur": 0.53
+ },
+ {
+  "word": "shark",
+  "title": "En-us-shark.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-shark.ogg",
+  "dur": 0.57
+ },
+ {
+  "word": "turtle",
+  "title": "En-us-turtle.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-turtle.ogg",
+  "dur": 0.48
+ },
+ {
+  "word": "umbrella",
+  "title": "En-us-umbrella.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-umbrella.ogg",
+  "dur": 0.68
+ },
+ {
+  "word": "violin",
+  "title": "En-us-violin.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-violin.ogg",
+  "dur": 0.74
+ },
+ {
+  "word": "whale",
+  "title": "En-us-whale.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-whale.ogg",
+  "dur": 0.58
+ },
+ {
+  "word": "fox",
+  "title": "En-us-fox.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-fox.ogg",
+  "dur": 0.69
+ },
+ {
+  "word": "yo-yo",
+  "title": "En-us-yo-yo.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-yo-yo.ogg",
+  "dur": 0.63
+ },
+ {
+  "word": "zebra",
+  "title": "En-us-zebra.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-zebra.ogg",
+  "dur": 0.79
+ },
+ {
+  "word": "crab",
+  "title": "En-us-crab.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-crab.ogg",
+  "dur": 0.6
+ },
+ {
+  "word": "fish",
+  "title": "En-us-fish.ogg",
+  "artist": "",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-fish.ogg",
+  "dur": 0.63
+ },
+ {
+  "word": "bird",
+  "title": "En-us-bird.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-bird.ogg",
+  "dur": 0.52
+ },
+ {
+  "word": "duck",
+  "title": "En-us-duck.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-duck.ogg",
+  "dur": 0.53
+ },
+ {
+  "word": "chicken",
+  "title": "En-us-chicken.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-chicken.ogg",
+  "dur": 0.52
+ },
+ {
+  "word": "cow",
+  "title": "En-us-cow.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-cow.ogg",
+  "dur": 0.53
+ },
+ {
+  "word": "pig",
+  "title": "En-us-pig.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-pig.ogg",
+  "dur": 0.51
+ },
+ {
+  "word": "tiger",
+  "title": "En-us-tiger.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-tiger.ogg",
+  "dur": 0.81
+ },
+ {
+  "word": "butterfly",
+  "title": "En-au-butterfly.ogg",
+  "artist": "Commander Keane",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-au-butterfly.ogg",
+  "dur": 0.69
+ },
+ {
+  "word": "apple",
+  "title": "En-us-apple.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-apple.ogg",
+  "dur": 0.47
+ },
+ {
+  "word": "pear",
+  "title": "En-us-pear.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-pear.ogg",
+  "dur": 0.51
+ },
+ {
+  "word": "mango",
+  "title": "En-us-mango.ogg",
+  "artist": "Sylvanmoon",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-mango.ogg",
+  "dur": 0.97
+ },
+ {
+  "word": "banana",
+  "title": "En-us-banana.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-banana.ogg",
+  "dur": 0.54
+ },
+ {
+  "word": "orange",
+  "title": "En-uk-orange.ogg",
+  "artist": "Association Shtooka, Judith Franck",
+  "license": "CC BY 3.0 us",
+  "page": "https://commons.wikimedia.org/wiki/File:En-uk-orange.ogg",
+  "dur": 1.02
+ },
+ {
+  "word": "watermelon",
+  "title": "En-us-watermelon.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-watermelon.ogg",
+  "dur": 0.69
+ },
+ {
+  "word": "strawberry",
+  "title": "En-us-strawberry.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-strawberry.ogg",
+  "dur": 0.74
+ },
+ {
+  "word": "pineapple",
+  "title": "En-us-pineapple.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-pineapple.ogg",
+  "dur": 0.64
+ },
+ {
+  "word": "coconut",
+  "title": "En-au-coconut.ogg",
+  "artist": "Commander Keane",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-au-coconut.ogg",
+  "dur": 0.72
+ },
+ {
+  "word": "lemon",
+  "title": "En-uk-lemon.ogg",
+  "artist": "Association Shtooka, Judith Franck",
+  "license": "CC BY 3.0 us",
+  "page": "https://commons.wikimedia.org/wiki/File:En-uk-lemon.ogg",
+  "dur": 0.56
+ },
+ {
+  "word": "red",
+  "title": "En-us-red.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-red.ogg",
+  "dur": 0.48
+ },
+ {
+  "word": "blue",
+  "title": "En-us-blue.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-blue.ogg",
+  "dur": 0.49
+ },
+ {
+  "word": "yellow",
+  "title": "En-us-yellow.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-yellow.ogg",
+  "dur": 0.5
+ },
+ {
+  "word": "green",
+  "title": "En-us-green.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-green.ogg",
+  "dur": 0.55
+ },
+ {
+  "word": "purple",
+  "title": "En-us-purple.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-purple.ogg",
+  "dur": 0.8
+ },
+ {
+  "word": "pink",
+  "title": "En-uk-pink.ogg",
+  "artist": "",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:En-uk-pink.ogg",
+  "dur": 1.19
+ },
+ {
+  "word": "white",
+  "title": "En-us-white.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-white.ogg",
+  "dur": 0.6
+ },
+ {
+  "word": "black",
+  "title": "En-uk-black.ogg",
+  "artist": "",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:En-uk-black.ogg",
+  "dur": 1.28
+ },
+ {
+  "word": "brown",
+  "title": "En-us-brown.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-brown.ogg",
+  "dur": 0.57
+ },
+ {
+  "word": "circle",
+  "title": "En-us-circle.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-circle.ogg",
+  "dur": 0.59
+ },
+ {
+  "word": "square",
+  "title": "En-us-square.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-square.ogg",
+  "dur": 0.7
+ },
+ {
+  "word": "triangle",
+  "title": "En-us-triangle.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-triangle.ogg",
+  "dur": 0.7
+ },
+ {
+  "word": "rectangle",
+  "title": "En-us-rectangle.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-rectangle.ogg",
+  "dur": 0.73
+ },
+ {
+  "word": "star",
+  "title": "En-us-star.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-star.ogg",
+  "dur": 0.66
+ },
+ {
+  "word": "heart",
+  "title": "En-us-heart.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-heart.ogg",
+  "dur": 0.58
+ },
+ {
+  "word": "diamond",
+  "title": "En-us-diamond.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-diamond.ogg",
+  "dur": 0.55
+ },
+ {
+  "word": "family",
+  "title": "En-us-family.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-family.ogg",
+  "dur": 0.6
+ },
+ {
+  "word": "father",
+  "title": "En-us-father.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-father.ogg",
+  "dur": 0.54
+ },
+ {
+  "word": "mother",
+  "title": "En-us-mother.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-mother.ogg",
+  "dur": 0.59
+ },
+ {
+  "word": "brother",
+  "title": "En-us-brother.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-brother.ogg",
+  "dur": 0.48
+ },
+ {
+  "word": "sister",
+  "title": "En-us-sister.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-sister.ogg",
+  "dur": 0.62
+ },
+ {
+  "word": "grandfather",
+  "title": "En-us-grandfather.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-grandfather.ogg",
+  "dur": 0.75
+ },
+ {
+  "word": "grandmother",
+  "title": "En-us-grandmother.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-grandmother.ogg",
+  "dur": 0.69
+ },
+ {
+  "word": "baby",
+  "title": "En-us-baby.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-baby.ogg",
+  "dur": 0.5
+ },
+ {
+  "word": "teacher",
+  "title": "En-us-teacher.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-teacher.ogg",
+  "dur": 0.86
+ },
+ {
+  "word": "friend",
+  "title": "En-us-friend.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-friend.ogg",
+  "dur": 0.71
+ },
+ {
+  "word": "hair",
+  "title": "En-us-hair.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-hair.ogg",
+  "dur": 0.46
+ },
+ {
+  "word": "head",
+  "title": "En-us-head.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-head.ogg",
+  "dur": 0.57
+ },
+ {
+  "word": "eyes",
+  "title": "En-us-eyes.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-eyes.ogg",
+  "dur": 0.57
+ },
+ {
+  "word": "ears",
+  "title": "En-us-ears.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-ears.ogg",
+  "dur": 0.57
+ },
+ {
+  "word": "nose",
+  "title": "En-us-nose.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-nose.ogg",
+  "dur": 0.6
+ },
+ {
+  "word": "mouth",
+  "title": "En-us-mouth.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-mouth.ogg",
+  "dur": 0.66
+ },
+ {
+  "word": "shoulders",
+  "title": "En-us-shoulders.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-shoulders.ogg",
+  "dur": 0.78
+ },
+ {
+  "word": "arms",
+  "title": "En-us-arms.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-arms.ogg",
+  "dur": 0.62
+ },
+ {
+  "word": "hands",
+  "title": "En-us-hands.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-hands.ogg",
+  "dur": 0.62
+ },
+ {
+  "word": "tummy",
+  "title": "En-au-tummy.ogg",
+  "artist": "Commander Keane",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-au-tummy.ogg",
+  "dur": 0.56
+ },
+ {
+  "word": "legs",
+  "title": "En-us-legs.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-legs.ogg",
+  "dur": 0.64
+ },
+ {
+  "word": "knees",
+  "title": "En-us-knees.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-knees.ogg",
+  "dur": 0.86
+ },
+ {
+  "word": "feet",
+  "title": "En-us-feet.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-feet.ogg",
+  "dur": 0.59
+ },
+ {
+  "word": "Hello!",
+  "title": "En-us-hello.ogg",
+  "artist": "Dvortygirl",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-hello.ogg",
+  "dur": 0.49
+ },
+ {
+  "word": "Good morning!",
+  "title": "En-us-good morning.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-good_morning.ogg",
+  "dur": 0.57
+ },
+ {
+  "word": "Good afternoon!",
+  "title": "En-us-good afternoon.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-good_afternoon.ogg",
+  "dur": 0.8
+ },
+ {
+  "word": "Good night!",
+  "title": "En-us-good night.ogg",
+  "artist": "Dvortygirl",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-good_night.ogg",
+  "dur": 0.58
+ },
+ {
+  "word": "Goodbye!",
+  "title": "En-us-goodbye.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-goodbye.ogg",
+  "dur": 0.6
+ },
+ {
+  "word": "See you later!",
+  "title": "En-au-see you later.ogg",
+  "artist": "Commander Keane",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-au-see_you_later.ogg",
+  "dur": 0.9
+ },
+ {
+  "word": "Thank you!",
+  "title": "En-uk-thank you.ogg",
+  "artist": "Association Shtooka, Judith Franck",
+  "license": "CC BY 3.0 us",
+  "page": "https://commons.wikimedia.org/wiki/File:En-uk-thank_you.ogg",
+  "dur": 0.64
+ },
+ {
+  "word": "You're welcome!",
+  "title": "En-uk-you're welcome.ogg",
+  "artist": "Association Shtooka, Judith Franck",
+  "license": "CC BY 3.0 us",
+  "page": "https://commons.wikimedia.org/wiki/File:En-uk-you%27re_welcome.ogg",
+  "dur": 1.06
+ },
+ {
+  "word": "Please.",
+  "title": "En-us-please.ogg",
+  "artist": "Dvortygirl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:En-us-please.ogg",
+  "dur": 0.6
+ }
+]

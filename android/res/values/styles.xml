@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash">#DDF5FB</color>
+    <color name="icon_bg">#D2F3F4</color>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/splash</item>
+        <item name="android:statusBarColor">#2FBF5A</item>
+        <item name="android:navigationBarColor">#FFF6C2</item>
+    </style>
+</resources>

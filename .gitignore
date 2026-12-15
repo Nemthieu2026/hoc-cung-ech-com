@@ -1,0 +1,8 @@
+node_modules/
+.signing/
+*.p12
+*.jks
+*.keystore
+pass.txt
+*.apk
+web/www/audio/
